@@ -1,6 +1,6 @@
 Keeping track of documentation for the following libraries on new versions of oxd.
 
-|Libraries|3.1.1|3.1.2|3.1.3|3.1.4|
+|Languages|3.1.1|3.1.2|3.1.3|3.1.4|
 |---|---|---|---|---|
 |Python|   |   |   |   |
 |Java|   |   |   |   |
@@ -9,6 +9,8 @@ Keeping track of documentation for the following libraries on new versions of ox
 |Ruby|   |   |   |   |
 |Perl|   |   |   |   |
 |Go|   |   |   |   |
+
+|Frameworks|3.1.1|3.1.2|3.1.3|3.1.4|
 |Java Spring|   |   |   |   |
 |Java Play Framework|   |   |   |   |
 |Ruby on Rails|       |   |   |   |
