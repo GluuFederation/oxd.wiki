@@ -9,6 +9,8 @@ Keeping track of documentation for the following libraries on new versions of ox
 |Ruby|   |   |   |   |
 |Perl|   |   |   |   |
 |Go|   |   |   |   |
+|C#|   |   |   |   |
+|Lua|   |   |   |   |
 
 |Frameworks|3.1.1|3.1.2|3.1.3|3.1.4|
 |---|---|---|---|---|
