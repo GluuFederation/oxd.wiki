@@ -16,4 +16,4 @@
 
 2. oxd connects the user to your preferred OpenID Connect Provider (OP) for authentication.
 
-3. After authentication, oxd returns the user with claims to your app to make an access decision. 
+3. After authentication, oxd returns the user with claims to your app to make an enrollment and access decision. 
