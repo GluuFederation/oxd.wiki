@@ -26,4 +26,4 @@ Scopes should be dynamically generated via discovery. At the very least, request
    - Text field that enables user to add roles that should be checked upon new user authentication
 
 ### Authentication Settings
-- Provide ability for plugin admin to use ACR levels (Gluu Server specific) to set supported authentication methods, e.g. `required ACR level >= 4` or `required ACR level >4`. 
+- Provide ability for plugin admin to use ACR levels (Gluu Server specific) to set supported authentication methods, e.g. `required ACR level >= 4` or `required ACR level >4`. This is useful in that it allows the app / plugin admin to request stronger authentication without explicitly requesting specific types of authentication, e.g. super gluu. 
