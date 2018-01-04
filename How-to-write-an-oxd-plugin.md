@@ -19,7 +19,7 @@ Scopes should be dynamically generated via discovery. At the very least, request
 
 - Checkbox to bypass the local authentication screen
 
-## Nice to have
+## Nice to have features
 ### Enrollment & Access Management Policy
 - Automatically login any user with an account in the OP
 - Only register and allow ongoing access to users with one or more of the following roles in the OpenID Provider:
