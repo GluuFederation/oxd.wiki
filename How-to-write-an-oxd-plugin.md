@@ -21,6 +21,8 @@ Scopes should be dynamically generated via discovery. At the very least, request
 
 ## Nice to have features
 ### Enrollment & Access Management Policy
+
+Two options: 
 - Automatically login any user with an account in the OP
 - Only register and allow ongoing access to users with one or more of the following roles in the OpenID Provider:
    - Text field that enables user to add roles that should be checked upon new user authentication
