@@ -2,7 +2,7 @@
 ### OP / oxd Settings
 - URI of the OpenID Provider
 - URI after logout
-- Port-login redirect URL 
+- Post-login redirect URL 
 - Client ID
 - Client Secret
 - oxd port/https url
