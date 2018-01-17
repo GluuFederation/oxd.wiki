@@ -8,7 +8,7 @@
 - oxd port/https url
 
 ### User Scopes
-Scopes should be dynamically generated via discovery. At the very least, request-able scopes should include: 
+Available scopes should be dynamically generated via discovery. At the very least, request-able scopes should include: 
 - openid
 - email
 - profile
