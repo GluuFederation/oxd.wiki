@@ -20,6 +20,10 @@
    `INFO  [org.xdi.oxd.server.service.SocketService] Server socket is bound to port: 8099, with timeout: 0 seconds. Start listening for notifications.` which indicates that oxd-server is started successfully. If that line is not in log file then start fails and package must not report that it's started successfully.
   * `/opt/oxd-server/data/oxd_db.mv.db` must be present
   * `/var/run/oxd-server.pid` must be present
+* stop oxd-server
+  * check oxd-server is not running
+* re-start oxd-server
+  * oxd-server must be running
 * uninstall package
   * check that all files listed in *install* section above are removed
 * install package and start again - the purpose of installation again is to check that we really clean up everything good during uninstallation and second installation and run of the oxd is successful
