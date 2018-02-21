@@ -17,5 +17,6 @@
   * `/etc/oxd/oxd-server/oxd-default-site-config.json` must be present
 * start oxd-server
   * `/var/log/oxd-server/oxd-server.log` must be present. Log file must contain line like
-   `INFO  [org.xdi.oxd.server.service.SocketService] Server socket is bound to port: 8099, with timeout: 0 seconds. Start listening for notifications.` which indicates that oxd-server is started successfully.
+   `INFO  [org.xdi.oxd.server.service.SocketService] Server socket is bound to port: 8099, with timeout: 0 seconds. Start listening for notifications.` which indicates that oxd-server is started successfully. If that line is not in log file then start fails and package must not report that it's started successfully.
   * `/opt/oxd-server/data/oxd_db.mv.db` must be present
+  * `/var/run/oxd-server.pid` must be present
