@@ -26,4 +26,5 @@
   * oxd-server must be running
 * uninstall package
   * check that all files listed in *install* section above are removed
+  * `/var/run/oxd-server.pid` must not be present
 * install package and start again - the purpose of installation again is to check that we really clean up everything good during uninstallation and second installation and run of the oxd is successful
