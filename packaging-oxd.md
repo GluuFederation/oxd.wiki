@@ -31,3 +31,6 @@ That will generate the new deb package.
  `tar cvfz oxd-server03.1.2.tar.gz oxd-server-3.1.2`
 
 3- copy the tar file inside of the rpmbuild folder:
+
+4- inside of rpmbuild/SPEC run this command:
+   `rpmbuild -ba oxd.spec`
