@@ -20,7 +20,7 @@ steps for deb package:
 
 That will generate the new deb package. 
 
-### packaging RPM:
+### Packaging RPM:
 
 1- fetch the git branch:
 
