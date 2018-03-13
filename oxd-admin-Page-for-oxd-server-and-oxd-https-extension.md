@@ -70,13 +70,19 @@ To make developers (using oxd-server) life easy and make the Client application 
 **Step 4**: oxd-server or oxd-https-extension ?
 - In this page user will select `oxd-server` or `oxd-https-extension` And Click on `Setup Client`
 
+*yuriyz : we don't need this page because setup_client can always be called against oxd-server. oxd-https-extension just delegates call to oxd-server which for oxd-admin is useless. I believe we have to completely drop step 4*
+
 ![image](https://github.com/centroxy/cent-image/blob/master/ui3.png)
 
 - Upon Successful registration `oxd id`, `ClientID` and `Client Secret` will be displayed in the UI
 
+*yuriyz : would it be possible to go over all document and use consistent names. In above sentence we use oxd id and ClientID and Client Secret. First does not have uppercased letters. Second has uppercase letters without spaces and finally the last has uppercases letters with space. Lets be more consistent. I propose to use Client Secret as base.*
+
 
 ###	LIST CLIENT APPLICATION
-Click on `Client List` to get the list of applications configured in `oxd-server`
+Click on `Client List` to get the list of applications configured in `oxd-server`.
+
+*yuriyz : how would oxd-admin get list of clients? We need to add special command to fetch it from oxd-server. At the end of this document please start Technical Details section and list there: a) language - java, build system - maven, UI framework that is going to be used and other details b) list all commands that must be added to oxd-server and are missed right now (e.g. list of clients).*
  
 ![image](https://github.com/centroxy/cent-image/blob/master/ui4.png)
 
