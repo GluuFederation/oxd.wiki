@@ -94,12 +94,12 @@ Select one Client application and delete which will remove the client entry from
 ###	EXPORT CLIENT APPLICATION SETTINGS
 Click on the export button to download the Configured Client application settings in to a Json file. This json file will contain Client application settings Such as `op host url`, `Auth Redirect url`, `Logout url`, `Scopes`, `Grant types`, `expiry date` etc. Oxd server Client applications or oxd-libraries can use this json file as input for other `oxd server` methods.
 
-* yuriyz : For convenience we need not only download but also show settings, buttons that we need: a) show json for oxd-server - oxd-server format b) show json for oxd-https-extension c) download json file for oxd-server d) download json file for oxd-https-extension. *
+*yuriyz : For convenience we need not only download but also show settings, buttons that we need: a) show json for oxd-server - oxd-server format b) show json for oxd-https-extension c) download json file for oxd-server d) download json file for oxd-https-extension.*
 
 ![image](https://github.com/centroxy/cent-image/blob/master/ui6.png)
 
 ###	VIEW OXD SERVER/ OXD HTTPS LOGS
-Select `View Logs` from oxd-ui to view `oxd-server` or `oxd-https-extension` logs in browser. No need to logon to server to access oxd log file. It will help to quickly view the logs 
+Select `View Logs` from oxd-admin to view `oxd-server` or `oxd-https-extension` logs in browser. No need to logon to server to access oxd log file. It will help to quickly view the logs 
  
 ![image](https://github.com/centroxy/cent-image/blob/master/ui7.png)
 
