@@ -1,4 +1,6 @@
 # Proposal for oxd UI
+
+*yuriyz : lets use everywhere oxd-admin instead of oxd UI*
  
 ## TABLE OF CONTENTS
 
