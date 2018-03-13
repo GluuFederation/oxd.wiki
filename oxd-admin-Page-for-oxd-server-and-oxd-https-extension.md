@@ -100,6 +100,8 @@ Click on the export button to download the Configured Client application setting
 
 ###	VIEW OXD SERVER/ OXD HTTPS LOGS
 Select `View Logs` from oxd-admin to view `oxd-server` or `oxd-https-extension` logs in browser. No need to logon to server to access oxd log file. It will help to quickly view the logs 
+
+*yuriyz: same as view logs I propose below put view configurations and show configurations for both oxd-conf.json and oxd-https.yml*
  
 ![image](https://github.com/centroxy/cent-image/blob/master/ui7.png)
 
