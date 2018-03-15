@@ -1,6 +1,7 @@
 # Proposal for oxd UI
 
 *yuriyz : lets use everywhere oxd-admin instead of oxd UI*
+Jajati: Sure
  
 ## TABLE OF CONTENTS
 
@@ -78,12 +79,15 @@ To make developers (using oxd-server) life easy and make the Client application 
 
 *yuriyz : would it be possible to go over all document and use consistent names. In above sentence we use oxd id and ClientID and Client Secret. First does not have uppercased letters. Second has uppercase letters without spaces and finally the last has uppercases letters with space. Lets be more consistent. I propose to use Client Secret as base.*
 
+Jajati: Sure
 
 ###	LIST CLIENT APPLICATION
 Click on `Client List` to get the list of applications configured in `oxd-server`.
 
 *yuriyz : how would oxd-admin get list of clients? We need to add special command to fetch it from oxd-server. At the end of this document please start Technical Details section and list there: a) language - java, build system - maven, UI framework that is going to be used and other details b) list all commands that must be added to oxd-server and are missed right now (e.g. list of clients).*
  
+Jajati: oxd-admin will directly access the H2/Redis Database to get the client list. No need to create oxd command to get client list.I will start technical document for this oxd-admin UI. I will list other oxd methods required.
+
 ![image](https://github.com/centroxy/cent-image/blob/master/ui4.png)
 
 ###	REMOVE CLIENT APPLICATION
