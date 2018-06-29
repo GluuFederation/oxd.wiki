@@ -1,8 +1,8 @@
 ## **oxd Platforms**
 
-|OS|3.1.3|3.1.2|3.1.1|3.0.1|3.0.0|
-|--|-----|-----|-----|-----|-----|
-|ubuntu14.04|[3.1.3](https://repo.gluu.org/ubuntu/pool/main/trusty/oxd-server_3.1.3-8~trusty+Ub14.04_all.deb)|[3.1.2](https://repo.gluu.org/ubuntu/pool/main/trusty/oxd-server_3.1.2-41~trusty+Ub14.04_all.deb)|[3.1.1](https://repo.gluu.org/ubuntu/pool/main/trusty/oxd-server_3.1.1-22~trusty+Ub14.04_all.deb)|[3.0.1](https://repo.gluu.org/ubuntu/pool/main/trusty-devel/gluu-oxd-server_3.0.1-1+trusty+Ub14.04_all.deb)||
+|OS|3.1.3.1|3.1.3|3.1.2|3.1.1|3.0.1|3.0.0|
+|--|-----|-----|-----|-----|-----|-----|
+|ubuntu14.04|[3.1.3.1](https://repo.gluu.org/ubuntu/pool/main/trusty-devel/oxd-server_3.1.3.1-6~trusty+Ub14.04_all.deb)|[3.1.3](https://repo.gluu.org/ubuntu/pool/main/trusty/oxd-server_3.1.3-8~trusty+Ub14.04_all.deb)|[3.1.2](https://repo.gluu.org/ubuntu/pool/main/trusty/oxd-server_3.1.2-41~trusty+Ub14.04_all.deb)|[3.1.1](https://repo.gluu.org/ubuntu/pool/main/trusty/oxd-server_3.1.1-22~trusty+Ub14.04_all.deb)|[3.0.1](https://repo.gluu.org/ubuntu/pool/main/trusty-devel/gluu-oxd-server_3.0.1-1+trusty+Ub14.04_all.deb)||
 |ubuntu16.04|[3.1.3](https://repo.gluu.org/ubuntu/pool/main/xenial/oxd-server_3.1.3-8~xenial+Ub16.04_all.deb)|[3.1.2](https://repo.gluu.org/ubuntu/pool/main/xenial/oxd-server_3.1.2-8~xenial+Ub16.04_all.deb)|[3.1.1](https://repo.gluu.org/ubuntu/pool/main/xenial/oxd-server_3.1.1-20~xenial+Ub16.04_all.deb)|[3.0.1](https://repo.gluu.org/ubuntu/pool/main/xenial-devel/gluu-oxd-server_3.0.1-1~xenial+Ub16.04_all.deb)|[3.0.0](https://repo.gluu.org/ubuntu/pool/main/xenial/gluu-oxd-server_3.0.0-1~xenial+Ub16.04_all.deb)|
 |debian8|[3.1.3](https://repo.gluu.org/debian/pool/main/stable/oxd-server_3.1.3-8~jessie+Db8_all.deb)|[3.1.2](https://repo.gluu.org/debian/pool/main/stable/oxd-server_3.1.2-8~jessie+Db8_all.deb)|[3.1.1](https://repo.gluu.org/debian/pool/main/stable/oxd-server_3.1.1-9~Db8_all.deb)|[3.0.1](https://repo.gluu.org/debian/pool/main/testing/gluu-oxd-server_3.0.1-1~jessie+Db8_all.deb)|[3.0.0](https://repo.gluu.org/debian/pool/main/stable/gluu-oxd-server_3.0.0-1~jessie+Db8_all.deb)|
 |debian9|[3.1.3](https://repo.gluu.org/debian/pool/main/stretch-testing/oxd-server_3.1.3-1~stretch+Db9_all.deb)
