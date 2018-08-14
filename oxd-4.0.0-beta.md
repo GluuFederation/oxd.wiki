@@ -19,7 +19,7 @@ https://github.com/GluuFederation/oxd/blob/version_4.0.0/oxd-server/src/main/res
 You can easily generate appropriate client via https://app.swaggerhub.com GUI, just add swagger spec and in upper right corner it's possible to download client as shown below:
 [[https://github.com/GluuFederation/docs-oxd-prod/blob/4.0.0/4.0.0/sources/img/generate_swagger_client.png]]
 
-If you are too lazy and don't wish to put specification on your own then you can navigate to mine public import here:
+As alternative you can navigate to mine public spec import here:
 https://app.swaggerhub.com/apis/yuriyz1/oxd-server/4.0.0
 
 Latest 4.0.0 is located here:
