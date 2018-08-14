@@ -15,7 +15,7 @@ All client code can be generated from swagger spec file:
 https://github.com/GluuFederation/oxd/blob/version_4.0.0/oxd-server/src/main/resources/swagger.yaml
 
 You can easily generate appropriate client with swagger gen or via https://app.swaggerhub.com GUI:
-
+[[https://github.com/GluuFederation/docs-oxd-prod/blob/4.0.0/4.0.0/sources/img/generate_swagger_client.png]]
 
 Latest 4.0.0 is located here:
 http://ox.gluu.org/maven/org/xdi/oxd-server/4.0.0-SNAPSHOT/oxd-server-4.0.0-SNAPSHOT.jar
