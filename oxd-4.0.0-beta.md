@@ -14,8 +14,16 @@ Major changes are:
 All client code can be generated from swagger spec file:
 https://github.com/GluuFederation/oxd/blob/version_4.0.0/oxd-server/src/main/resources/swagger.yaml
 
-You can easily generate appropriate client with swagger gen or via https://app.swaggerhub.com GUI:
+You can easily generate appropriate client via https://app.swaggerhub.com GUI, just add swagger spec and in upper right corner it's possible to download client as shown below:
 [[https://github.com/GluuFederation/docs-oxd-prod/blob/4.0.0/4.0.0/sources/img/generate_swagger_client.png]]
 
 Latest 4.0.0 is located here:
 http://ox.gluu.org/maven/org/xdi/oxd-server/4.0.0-SNAPSHOT/oxd-server-4.0.0-SNAPSHOT.jar
+
+## Run oxd-server 4.0.0
+
+To run oxd-server:
+* download jar file http://ox.gluu.org/maven/org/xdi/oxd-server/4.0.0-SNAPSHOT/oxd-server-4.0.0-SNAPSHOT.jar
+* download yml file https://github.com/GluuFederation/oxd/blob/version_4.0.0/oxd-server/src/main/resources/oxd-server.yml
+* put it in one directory, move inside it and run (java 1.8 is required)
+`java -jar oxd-server-4.0.0-SNAPSHOT.jar server oxd-server.yml`
