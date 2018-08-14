@@ -3,6 +3,7 @@
 As of 14 August our oxd 4.0.0 is in beta state.
 
 Major changes are:
+* introduced swagger 2.0 to oxd (we will move to 3.0 someday when swagger codegen is ready)
 * socket transport is removed from oxd-server
 * https transport is made as main transport 
 * oxd-https-extension module is completely removed. Now oxd-server based on https/http transport.
