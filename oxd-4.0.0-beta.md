@@ -3,13 +3,14 @@
 As of 14 August our oxd 4.0.0 is in beta state.
 
 Major changes are:
-* socket transport is remove from oxd-server
+* socket transport is removed from oxd-server
 * https transport is made as main transport 
-* oxd-https-extension module is completely removed. Now oxd-server starts https transport.
+* oxd-https-extension module is completely removed. Now oxd-server based on https/http transport.
 * all configuration is now in one single yaml file, see: https://github.com/GluuFederation/oxd/blob/version_4.0.0/oxd-server/src/main/resources/oxd-server.yml
 * new tests set-up and tear-down based on dropwizard
-* Updrade dropwizard to latest stable 1.3.1 version
+* Updraded dropwizard to latest stable 1.3.1 version
 * Solved conflict between jackson 1.x and jackson 2.x (improvement is opened on oxCore project)
+* Changes in core oxd commands runner to avoid rundandant serialization/deserialization which was used by sockets.
 
 All client code can be generated from swagger spec file:
 https://github.com/GluuFederation/oxd/blob/version_4.0.0/oxd-server/src/main/resources/swagger.yaml
