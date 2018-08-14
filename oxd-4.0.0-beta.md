@@ -9,7 +9,7 @@ Major changes are:
 * oxd-https-extension module is completely removed. Now oxd-server based on https/http transport.
 * all configuration is now in one single yaml file, see: https://github.com/GluuFederation/oxd/blob/version_4.0.0/oxd-server/src/main/resources/oxd-server.yml
 * new tests set-up and tear-down based on dropwizard
-* Updraded dropwizard to latest stable 1.3.1 version
+* Upgraded dropwizard to latest stable 1.3.1 version
 * Solved conflict between jackson 1.x and jackson 2.x (improvement is opened on oxCore project)
 * Changes in core oxd commands runner to avoid rundandant serialization/deserialization which was used by sockets.
 
