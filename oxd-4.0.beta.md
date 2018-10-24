@@ -1,4 +1,4 @@
-# oxd 4.0.0 beta
+# oxd 4.0.beta
 
 As of 14 August our oxd 4.0.0 is in beta state.
 
@@ -38,3 +38,7 @@ Windows:
 
 Unix:
 `java -cp bcprov-jdk15on-1.54.jar:oxd-server-4.0.0-SNAPSHOT.jar org.xdi.oxd.server.OxdServerApplication server oxd-server.yml`
+
+## Packaging
+
+In oxd 4.0.beta `oxd-server` and `oxd-https-extension` is merged into one single application and it is called `oxd-server`. 
