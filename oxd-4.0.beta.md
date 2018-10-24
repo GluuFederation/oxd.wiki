@@ -1,7 +1,5 @@
 # oxd 4.0.beta
 
-As of 14 August our oxd 4.0.0 is in beta state.
-
 Major changes are:
 * introduced swagger 2.0 to oxd (we will move to 3.0 someday when swagger codegen is ready)
 * socket transport is removed from oxd-server
