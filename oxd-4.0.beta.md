@@ -33,7 +33,7 @@ To run oxd-server:
 * put it in one directory, correct oxd-server.yml if needed, move inside it and run (java 1.8 is required)
 
 Windows:
-`java -cp bcprov-jdk15on-1.54.jar;oxd-server-4.0.0-SNAPSHOT.jar org.xdi.oxd.server.OxdServerApplication server oxd-server.yml`
+`java -cp bcprov-jdk15on-1.54.jar;oxd-server-4.0.beta-SNAPSHOT.jar org.xdi.oxd.server.OxdServerApplication server oxd-server.yml`
 
 Unix:
 `java -cp bcprov-jdk15on-1.54.jar:oxd-server-4.0.0-SNAPSHOT.jar org.xdi.oxd.server.OxdServerApplication server oxd-server.yml`
