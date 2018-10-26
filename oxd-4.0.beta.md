@@ -33,10 +33,10 @@ To run oxd-server:
 * put it in one directory, correct oxd-server.yml if needed, move inside it and run (java 1.8 is required)
 
 Windows:
-`java -cp bcprov-jdk15on-1.54.jar;oxd-server-4.0.beta-SNAPSHOT.jar org.xdi.oxd.server.OxdServerApplication server oxd-server.yml`
+`java -Djava.net.preferIPv4Stack=true -cp bcprov-jdk15on-1.54.jar;oxd-server-4.0.beta-SNAPSHOT.jar org.xdi.oxd.server.OxdServerApplication server oxd-server.yml`
 
 Unix:
-`java -cp bcprov-jdk15on-1.54.jar:oxd-server-4.0.0-SNAPSHOT.jar org.xdi.oxd.server.OxdServerApplication server oxd-server.yml`
+`java -Djava.net.preferIPv4Stack=true -cp bcprov-jdk15on-1.54.jar:oxd-server-4.0.0-SNAPSHOT.jar org.xdi.oxd.server.OxdServerApplication server oxd-server.yml`
 
 ## Packaging oxd 4.0.beta
 
@@ -63,7 +63,7 @@ Layout:
 
 Init script should run oxd as
 ```
-`java -cp /opt/oxd-server/lib/bcprov-jdk15on-1.54.jar:/opt/oxd-server/lib/oxd-server.jar org.xdi.oxd.server.OxdServerApplication server /opt/oxd-server/conf/oxd-server.yml`
+`java -Djava.net.preferIPv4Stack=true -cp /opt/oxd-server/lib/bcprov-jdk15on-1.54.jar:/opt/oxd-server/lib/oxd-server.jar org.xdi.oxd.server.OxdServerApplication server /opt/oxd-server/conf/oxd-server.yml`
 ```
 
 Init script has to check log file, if log as last line has `org.eclipse.jetty.server.Server: Started`, then oxd is started successfully. If not then it failed to start and we should say `Failed to start oxd-server, please check /var/log/oxd-server.log file for details`.
