@@ -42,6 +42,8 @@ Unix:
 
 In oxd 4.0.beta `oxd-server` and `oxd-https-extension` is merged into one single application and it is called `oxd-server`. 
 
+Name of the package should be `oxd-server-4.0.beta` (we don't want on `apt-get install oxd-server` get beta package installed).
+
 Layout:
 ```
 /opt/oxd-server
