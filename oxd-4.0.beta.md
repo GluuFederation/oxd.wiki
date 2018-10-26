@@ -9,27 +9,28 @@ Major changes are:
 * new tests set-up and tear-down based on dropwizard
 * Upgraded dropwizard to latest stable 1.3.1 version
 * Solved conflict between jackson 1.x and jackson 2.x (improvement is opened on oxCore project)
-* Changes in core oxd commands runner to avoid rundandant serialization/deserialization which was used by sockets.
+* Changes in core oxd commands runner to avoid rendundant serialization/deserialization which was used by sockets.
 
 All client code can be generated from swagger spec file:
-https://github.com/GluuFederation/oxd/blob/version_4.0.0/oxd-server/src/main/resources/swagger.yaml
+https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/resources/swagger.yaml
 
 You can easily generate appropriate client via https://app.swaggerhub.com GUI, just add swagger spec and in upper right corner it's possible to download client as shown below:
 [[https://github.com/GluuFederation/docs-oxd-prod/blob/4.0.0/4.0.0/sources/img/generate_swagger_client.png]]
 
-As alternative you can navigate to mine public spec import here:
+As alternative you can navigate to mine public spec import here (which can be outdated, so better to use own one):
 https://app.swaggerhub.com/apis/yuriyz1/oxd-server/4.0.0
 
-Latest 4.0.0 is located here:
-http://ox.gluu.org/maven/org/xdi/oxd-server/4.0.0-SNAPSHOT/oxd-server-4.0.0-SNAPSHOT.jar
+Latest 4.0.beta is located here:
+http://ox.gluu.org/maven/org/xdi/oxd-server/4.0.beta-SNAPSHOT/oxd-server-4.0.beta-SNAPSHOT.jar
 
-## Run oxd-server 4.0.0
+## Run oxd-server 4.0.beta
 
 To run oxd-server:
-* download jar file http://ox.gluu.org/maven/org/xdi/oxd-server/4.0.0-SNAPSHOT/oxd-server-4.0.0-SNAPSHOT.jar
+* download jar file http://ox.gluu.org/maven/org/xdi/oxd-server/4.0.beta-SNAPSHOT/oxd-server-4.0.beta-SNAPSHOT.jar
 * download jar file http://ox.gluu.org/maven/org/bouncycastle/bcprov-jdk15on/1.54/bcprov-jdk15on-1.54.jar
-* download yml file https://github.com/GluuFederation/oxd/blob/version_4.0.0/oxd-server/src/main/resources/oxd-server.yml
-* put it in one directory, move inside it and run (java 1.8 is required)
+* download yml file https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/resources/oxd-server.yml
+* download keystore file https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/resources/oxd-server.keystore
+* put it in one directory, correct oxd-server.yml if needed, move inside it and run (java 1.8 is required)
 
 Windows:
 `java -cp bcprov-jdk15on-1.54.jar;oxd-server-4.0.0-SNAPSHOT.jar org.xdi.oxd.server.OxdServerApplication server oxd-server.yml`
