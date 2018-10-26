@@ -45,10 +45,10 @@ Layout:
 ```
 /opt/oxd-server
      - bin
-       - lsox.sh
-       - oxd-start.sh
+       - lsox.sh (https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/bin/lsox.sh)
+       - oxd-start.sh (https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/bin/oxd-start.sh)
      - data
-       - oxd_db.mv.db     
+       - oxd_db.mv.db  (oxd-server will create this file automatically, it must have write access to this folder)     
      - conf
        - oxd-server.yml  (https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/resources/oxd-server.yml)     
        - oxd-server.keystore  (https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/resources/oxd-server.keystore)
