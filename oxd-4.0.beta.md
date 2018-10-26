@@ -62,3 +62,5 @@ Init script should run oxd as
 ```
 `java -cp /opt/oxd-server/lib/bcprov-jdk15on-1.54.jar:/opt/oxd-server/lib/oxd-server.jar org.xdi.oxd.server.OxdServerApplication server /opt/oxd-server/conf/oxd-server.yml`
 ```
+
+Init script has to check log file, if log as last line has `org.eclipse.jetty.server.Server: Started`, then oxd is started successfully. If not then it failed to start and we should say `Failed to start oxd-server, please check /var/log/oxd-server.log file for details`.
