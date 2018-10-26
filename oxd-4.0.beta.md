@@ -69,3 +69,5 @@ Init script should run oxd as
 Init script has to check log file, if log as last line has `org.eclipse.jetty.server.Server: Started`, then oxd is started successfully. If not then it failed to start and we should say `Failed to start oxd-server, please check /var/log/oxd-server.log file for details`.
 
 Log file location: `/var/log/oxd-server.log`.
+
+Note that configuration files are under `/opt/oxd-server/conf` folder (not under `/etc/oxd-server`), it is because it is easier to keep everything under `/opt/oxd-server` and we don't need wheels while coding scripts (which work from self-contained zip out of the box).
