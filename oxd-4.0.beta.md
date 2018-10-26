@@ -28,8 +28,8 @@ http://ox.gluu.org/maven/org/xdi/oxd-server/4.0.beta-SNAPSHOT/oxd-server-4.0.bet
 To run oxd-server:
 * download jar file http://ox.gluu.org/maven/org/xdi/oxd-server/4.0.beta-SNAPSHOT/oxd-server-4.0.beta-SNAPSHOT.jar
 * download jar file http://ox.gluu.org/maven/org/bouncycastle/bcprov-jdk15on/1.54/bcprov-jdk15on-1.54.jar
-* download yml file https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/resources/oxd-server.yml
-* download keystore file https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/resources/oxd-server.keystore
+* download yml file https://raw.githubusercontent.com/GluuFederation/oxd/version_4.0.beta/oxd-server/src/main/resources/oxd-server.yml
+* download keystore file https://github.com/GluuFederation/oxd/raw/version_4.0.beta/oxd-server/src/main/resources/oxd-server.keystore
 * put it in one directory, correct oxd-server.yml if needed, move inside it and run (java 1.8 is required)
 
 Windows:
