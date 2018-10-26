@@ -37,6 +37,28 @@ Windows:
 Unix:
 `java -cp bcprov-jdk15on-1.54.jar:oxd-server-4.0.0-SNAPSHOT.jar org.xdi.oxd.server.OxdServerApplication server oxd-server.yml`
 
-## Packaging
+## Packaging oxd 4.0.beta
 
 In oxd 4.0.beta `oxd-server` and `oxd-https-extension` is merged into one single application and it is called `oxd-server`. 
+
+Layout:
+```
+/opt/oxd-server
+     - bin
+       - lsox.sh
+       - oxd-start.sh
+     - data
+       - oxd_db.mv.db     
+     - conf
+       - oxd-server.yml  (https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/resources/oxd-server.yml)     
+       - oxd-server.keystore  (https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/resources/oxd-server.keystore)
+       - swagger.yaml (https://github.com/GluuFederation/oxd/blob/version_4.0.beta/oxd-server/src/main/resources/swagger.yaml)
+     - lib
+       - bcprov-jdk15on-1.54.jar  (http://ox.gluu.org/maven/org/bouncycastle/bcprov-jdk15on/1.54/bcprov-jdk15on-1.54.jar)
+       - oxd-server.jar (http://ox.gluu.org/maven/org/xdi/oxd-server/4.0.beta-SNAPSHOT/oxd-server-4.0.beta-SNAPSHOT.jar)
+```
+
+Init script should run oxd as
+```
+`java -cp /opt/oxd-server/lib/bcprov-jdk15on-1.54.jar:/opt/oxd-server/lib/oxd-server.jar org.xdi.oxd.server.OxdServerApplication server /opt/oxd-server/conf/oxd-server.yml`
+```
