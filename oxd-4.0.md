@@ -20,8 +20,8 @@ You can easily generate appropriate client via https://app.swaggerhub.com GUI, j
 As alternative you can navigate to mine public spec import here (which can be outdated, so better to use own one):
 https://app.swaggerhub.com/apis/yuriyz1/oxd-server/4.0
 
-Latest 4.0.beta is located here:
-http://ox.gluu.org/maven/org/gluu/oxd-server/4.0-SNAPSHOT/oxd-server-4.0.beta-SNAPSHOT.jar
+Latest 4.0 is located here:
+http://ox.gluu.org/maven/org/gluu/oxd-server/4.0-SNAPSHOT/oxd-server-4.0-SNAPSHOT.jar
 
 ## Run oxd-server 4.0
 
