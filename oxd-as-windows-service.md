@@ -1,4 +1,4 @@
-This tutorial cover the steps involved to generate EXE file to install oxd-server as service on windows operating system. Here, we will also see the procedure to install and uninstall oxd-server from windows OS using the EXE file.
+This tutorial cover the steps involved to generate EXE file for installation oxd-server as service on windows operating system. Here, we will also see the procedure to install and uninstall oxd-server from windows OS using the EXE file.
 
 ## How to generate OXD windows executable installation file (`oxd-server.exe`)
 
