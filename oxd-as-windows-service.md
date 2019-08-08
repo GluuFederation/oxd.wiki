@@ -10,46 +10,46 @@ There are 2 ways of generating `oxd-server.exe`. The first one is to generate di
 
 1. Windows OS
 
-We can generate EXE only on Windows OS. Other OS like linux, Mac etc can not be used for EXE generation.
+   We can generate EXE only on Windows OS. Other OS like linux, Mac etc can not be used for EXE generation.
 
 1. Java 8+
 
-Install [Java Standard Edition](http://www.oracle.com/technetwork/java/javase/downloads/2133151) version 8 or higher. Set `JRE_HOME` environment variable on windows.
+   Install [Java Standard Edition](http://www.oracle.com/technetwork/java/javase/downloads/2133151) version 8 or higher. Set `JRE_HOME` environment variable on windows.
 
 1. Maven 3+
 
-Download [maven](https://maven.apache.org/download.cgi) and follow the simple installation instructions. Ensure the `bin` directory is added to your PATH.
+   Download [maven](https://maven.apache.org/download.cgi) and follow the simple installation instructions. Ensure the `bin` directory is added to your PATH.
 
 1. Git
 
-Download and install [git](https://git-scm.com/).
+   Download and install [git](https://git-scm.com/).
 
 1. Inno Setup
 
-Download and install [Inno Setup](http://www.jrsoftware.org/isdl.php) on Windows OS. Set `INNOSETUP_HOME` environment variable pointing to home folder of Inno Setup installation (eg: `C:\Program Files (x86)\Inno Setup 5`).
+   Download and install [Inno Setup](http://www.jrsoftware.org/isdl.php) on Windows OS. Set `INNOSETUP_HOME` environment variable pointing to home folder of Inno Setup installation (eg: `C:\Program Files (x86)\Inno Setup 5`).
 
 #### Steps
 
 1. Clone 4.0 version of oxd project from [Github](https://github.com/GluuFederation/oxd)
 
-If you have `git` installed, just open a console and run below command to clone the project.
-```
-git clone https://github.com/GluuFederation/oxd.git
-git checkout version_4.0
-```
+   If you have `git` installed, just open a console and run below command to clone the project.
+   ```
+   git clone https://github.com/GluuFederation/oxd.git
+   git checkout version_4.0
+   ```
 
 1. Open file ${OXD_HOME}/oxd-server/pom.xml and to generate exe using maven build set `skip.exe.generation` property to `false` and set path of `ISCC.exe` inside home folder of Inno Setup installation (eg: `C:\Program Files (x86)\Inno Setup 5\ISCC.exe`) in `inno.setup.path` property.
 
-```
-<skip.exe.generation>false</skip.exe.generation>
-<inno.setup.path>C:/Program Files (x86)/Inno Setup 5/ISCC.exe</inno.setup.path>
-```
+   ```
+   <skip.exe.generation>false</skip.exe.generation>
+   <inno.setup.path>C:/Program Files (x86)/Inno Setup 5/ISCC.exe</inno.setup.path>
+   ```
 
 1. Issue the below command to build oxd project
-```
-mvn clean install -Dmaven.test.skip=true
-```
-Depending on connection speed and computer performance, it may take a couple of minutes to download all required dependencies and build the project.
+   ```
+   mvn clean install -Dmaven.test.skip=true
+   ```
+   Depending on connection speed and computer performance, it may take a couple of minutes to download all required dependencies and build the project.
 
 1. Once the project build is completed `oxd-server.exe` will be generated in `${OXD_HOME}/oxd-server/target` folder.
 
@@ -61,15 +61,15 @@ If you are not interested in generating EXE using maven build of source code the
 
 1. Windows OS
 
-We can generate EXE only on Windows OS. Other OS like linux, Mac etc can not be used for EXE generation.
+   We can generate EXE only on Windows OS. Other OS like linux, Mac etc can not be used for EXE generation.
 
 1. JRE 8+
 
-Install [JRE](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) version 8 or higher. Set `JRE_HOME` environment variable on windows.
+   Install [JRE](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) version 8 or higher. Set `JRE_HOME` environment variable on windows.
 
 1. Inno Setup
 
-Download and install [Inno Setup](http://www.jrsoftware.org/isdl.php) on Windows OS. Set `INNOSETUP_HOME` environment variable pointing to home folder of Inno Setup installation (eg: `C:\Program Files (x86)\Inno Setup 5`).
+   Download and install [Inno Setup](http://www.jrsoftware.org/isdl.php) on Windows OS. Set `INNOSETUP_HOME` environment variable pointing to home folder of Inno Setup installation (eg: `C:\Program Files (x86)\Inno Setup 5`).
 
 #### Steps
 
