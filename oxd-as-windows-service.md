@@ -98,8 +98,8 @@ If installed as `windows service` then the oxd server will start automatically a
 
 ### OXD windows executable installation file generation in linux
 
-In linux OS [Inno Setup](http://www.jrsoftware.org/isdl.php) can not installed directly as it is a windows executable file. First we need to extract `Inno Setup` EXE using [Innoextract](http://constexpr.org/innoextract/) then we need to run
-`ISCC.exe` inside the extracted  `Inno Setup` using [Wine](https://www.winehq.org/). We are getting below error when running `ISCC.exe` with wine with path of innosetup configuration file for oxd EXE generation (generate-oxd-exe.iss). On windows command is working properly.
+In linux OS [Inno Setup](http://www.jrsoftware.org/isdl.php) can not installed directly as it is a windows executable file. For oxd EXE generation on linux OS, first we need to extract `Inno Setup` EXE using [Innoextract](http://constexpr.org/innoextract/) then we need to run
+`ISCC.exe` (inside the extracted  `Inno Setup`) using [Wine](https://www.winehq.org/). We are getting below error when we are running `ISCC.exe` with wine.Here we also need to provide path of innosetup configuration file for oxd EXE generation (generate-oxd-exe.iss) in wine command. On windows command is working properly.
 
 -- Command Executed
 ```
