@@ -2,7 +2,7 @@ This tutorial cover the steps involved to generate EXE file for installation oxd
 
 ## How to generate OXD windows executable installation file (`oxd-server.exe`)
 
-There are 2 ways of generating `oxd-server.exe`. The first one is to generate directly from maven build of (oxd project)[https://github.com/GluuFederation/oxd]. Another way of generating EXE is by using batch file. The important point we should note here is that EXE file can be only generated in windows OS. We are yet not successful to generate exe in OS other than windows (eg: linux). We will also discuss the challenges we are facing to generate EXE on linux. So let's see the EXE generation using maven first.
+There are 2 ways of generating `oxd-server.exe`. The first one is to generate directly from maven build of (oxd project)[https://github.com/GluuFederation/oxd]. Another way of generating EXE is by using batch file. The important point we should note here is that EXE file can be only generated in windows OS. We are yet not successful to generate exe in OS other than windows (eg: linux). In this tutorial, we will also discuss the challenges we are facing to generate EXE on linux. So let's see the EXE generation using maven first.
 
 ### EXE generation using maven
 
@@ -101,6 +101,10 @@ If installed as `windows service` then the oxd server will start automatically a
 In linux OS [Inno Setup](http://www.jrsoftware.org/isdl.php) can not installed directly as it is a windows executable file. First we need to extract `Inno Setup` EXE using [Innoextract](http://constexpr.org/innoextract/) then we need to run
 `ISCC.exe` inside the extracted  `Inno Setup` using [Wine](https://www.winehq.org/). We are getting below error when running `ISCC.exe` with wine with path of innosetup configuration file for oxd EXE generation (generate-oxd-exe.iss). On windows command is working properly.
 
+-- Command Executed
+```
+wine /tmp/app/ISCC.exe /Foxd-server /tmp/oxd/oxd-server/src/main/bin/generate-oxd-exe.iss
+```
 ```
 0009:fixme:process:SetProcessDEPPolicy (1): stub
 0009:fixme:process:SetProcessDEPPolicy (1): stub
