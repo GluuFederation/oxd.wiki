@@ -105,6 +105,8 @@ In linux OS [Inno Setup](http://www.jrsoftware.org/isdl.php) can not installed d
 ```
 wine /tmp/app/ISCC.exe /Foxd-server /tmp/oxd/oxd-server/src/main/bin/generate-oxd-exe.iss
 ```
+-- Error
+
 ```
 0009:fixme:process:SetProcessDEPPolicy (1): stub
 0009:fixme:process:SetProcessDEPPolicy (1): stub
