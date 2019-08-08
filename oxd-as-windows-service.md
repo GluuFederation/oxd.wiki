@@ -2,7 +2,7 @@ This tutorial cover the steps involved to generate EXE file for installation oxd
 
 ## How to generate OXD windows executable installation file (`oxd-server.exe`)
 
-There are 2 ways of generating `oxd-server.exe`. The first one is to generate directly from maven build of (oxd project)[https://github.com/GluuFederation/oxd]. Another way of generating EXE is by using batch file. The important point we should note here is that EXE file can be only generated in windows OS. We are yet not successful to generate exe in OS other than windows (eg: linux). In this tutorial, we will also discuss the challenges we are facing to generate EXE on linux. So let's see the EXE generation using maven first.
+There are 2 ways of generating `oxd-server.exe`. The first one is to generate directly from maven build of [oxd project](https://github.com/GluuFederation/oxd). Another way of generating EXE is by using batch file. The important point we should note here is that EXE file can be only generated in windows OS. We are yet not successful to generate exe in OS other than windows (eg: linux). In this tutorial, we will also discuss the challenges we are facing to generate EXE on linux. So let's see the EXE generation using maven first.
 
 ### EXE generation using maven
 
