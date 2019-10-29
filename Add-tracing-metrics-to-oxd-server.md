@@ -1,7 +1,7 @@
 # How to enable tracing metrics in oxd server
 
-1. Download and run jaeger locally or on server from : https://www.jaegertracing.io/download/
-Jaeger can be run locally/on server directly using  Docker: 
+1. Download and run jaeger locally or server from : https://www.jaegertracing.io/download/
+Jaeger can be run locally/server directly using  Docker: 
 docker run -d -p 5775:5775/udp -p 16686:16686 jaegertracing/all-in-one:latest
 
 1. In `oxd-server.yml` set following properties for tracing.
