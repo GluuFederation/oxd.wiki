@@ -6,14 +6,14 @@ docker run -d -p 5775:5775/udp -p 16686:16686 jaegertracing/all-in-one:latest
 
 1. In `oxd-server.yml` set following properties for tracing.
 
-```
-**enable_tracing** - set this property to "true" to enable tracing.
+   ```
+   **enable_tracing** - set this property to "true" to enable tracing.
 
-**tracer** - mention tracer whether "jaeger" or "zipkin".
+   **tracer** - mention tracer whether "jaeger" or "zipkin".
 
-**tracer_host** - mention tracer host
+   **tracer_host** - mention tracer host
 
-**tracer_port** - mention tracer port
-``` 
+   **tracer_port** - mention tracer port
+   ``` 
 
-1. Start OXD server. Now server can be monitored at jaeger on url  : http://<jaeger-host>:16686
+1. Start OXD server. Now server can be monitored at jaeger on url  : http://{jaeger-host}:16686
