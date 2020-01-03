@@ -7,8 +7,8 @@ For this purpose we need 5 VMs. My VMs are as follows:
 | ------------- |-------------------| ------------------|
 | Gluu Server   | op.mygluu.org     | 192.168.56.104    |
 | Redis Server  | redis.mygluu.org  | 192.168.56.103    |
-| Oxd Server 1  | oxd1.mygluu.org   | 192.168.56.101    |
-| Oxd Server 2  | oxd2.mygluu.org   | 192.168.56.102    |
+| oxd Server 1  | oxd1.mygluu.org   | 192.168.56.101    |
+| oxd Server 2  | oxd2.mygluu.org   | 192.168.56.102    |
 | Load Balancer | lb.mygluu.org     | 192.168.56.105    |
 
 
@@ -71,7 +71,7 @@ Enable and start stunnel:
 # systemctl start stunnel.service
 ```
 
-## Oxd Server 1 & 2 [oxd1.mygluu.org and oxd2.mygluu.org]
+## oxd Server 1 & 2 [oxd1.mygluu.org and oxd2.mygluu.org]
 
 Please repeat the following instructions on oxd1.mygluu.org and oxd2.mygluu.org
 
