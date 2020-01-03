@@ -1,7 +1,7 @@
 # Setting up oxd-server Cluster
 
-In this tutorial we are going to setup oxd-server cluster with nginx load balancer on CentOS 7.
-For this purpose we need 5 VMs. My VMs are as follows:
+In this tutorial, we are going to set up an oxd server cluster with an nginx load balancer on CentOS 7.
+For this purpose, we need 5 VMs. This tutorial uses the following VMs:
 
 | Name          | Hostname          | IP address        |
 | ------------- |-------------------| ------------------|
@@ -14,41 +14,57 @@ For this purpose we need 5 VMs. My VMs are as follows:
 
 ## Gluu Server [op.mygluu.org]
 
-Install gluu server as described in https://www.gluu.org/docs/ce/4.0/installation-guide/install-centos/
+[Install](https://www.gluu.org/docs/ce/4.0/installation-guide/install-centos/) a Gluu Server
 
 ## Redis Server [redis.mygluu.org]
 
-Install redis server and stunnel
+Install Redis server and Stunnel:
 
 ```
-# yum clean all
-# yum install -y epel-release
-# yum install -y redis stunnel
+yum clean all
 ```
 
-Enable and start redis:
-
 ```
-# systemctl enable redis.service
-# systemctl start redis.service
+yum install -y epel-release
 ```
 
-Generate certificate for stunnel
 ```
-# openssl req -x509 -nodes -days 3650 -newkey rsa:2048 -batch -keyout /etc/stunnel/redis-server.key -out /etc/stunnel/redis-server.crt
-```
-
-Combine `redis-server.key` and `redis-server.crt` to make `redis-server.pem` and set permissions
-
-```
-# cat /etc/stunnel/redis-server.key /etc/stunnel/redis-server.crt > /etc/stunnel/redis-server.pem
-# chmod 600 /etc/stunnel/redis-server.key
-# chmod 600 /etc/stunnel/redis-server.pem
+yum install -y redis stunnel
 ```
 
-We need to copy `redis-server.pem` to each oxd-server node.
+Enable and start Redis:
 
-Write the following content to `/etc/stunnel/stunnel.conf`
+```
+systemctl enable redis.service
+```
+
+```
+systemctl start redis.service
+```
+
+Generate a certificate for stunnel:
+
+```
+openssl req -x509 -nodes -days 3650 -newkey rsa:2048 -batch -keyout /etc/stunnel/redis-server.key -out /etc/stunnel/redis-server.crt
+```
+
+Combine `redis-server.key` and `redis-server.crt` to make `redis-server.pem` and set permissions:
+
+```
+cat /etc/stunnel/redis-server.key /etc/stunnel/redis-server.crt > /etc/stunnel/redis-server.pem
+```
+
+```
+chmod 600 /etc/stunnel/redis-server.key
+```
+
+```
+chmod 600 /etc/stunnel/redis-server.pem
+```
+
+Next, copy `redis-server.pem` to each oxd server node.
+
+Write the following content to `/etc/stunnel/stunnel.conf`:
 
 ```
 pid = /run/stunnel-redis.pid
@@ -58,34 +74,49 @@ accept = redis.mygluu.org:16379
 connect = 127.0.0.1:6379
 ```
 
-Download stunnel-systemd script:
+Download the stunnel-systemd script:
 
 ```
-# wget https://raw.githubusercontent.com/liuliang/centos-stunnel-systemd/master/stunnel.service -O /lib/systemd/system/stunnel.service
+wget https://raw.githubusercontent.com/liuliang/centos-stunnel-systemd/master/stunnel.service -O /lib/systemd/system/stunnel.service
 ```
 
 Enable and start stunnel:
 
 ```
-# systemctl enable stunnel.service
-# systemctl start stunnel.service
+systemctl enable stunnel.service
+```
+
+```
+systemctl start stunnel.service
 ```
 
 ## oxd Server 1 & 2 [oxd1.mygluu.org and oxd2.mygluu.org]
 
-Please repeat the following instructions on oxd1.mygluu.org and oxd2.mygluu.org
+Perform the following instructions on **both** oxd1.mygluu.org and oxd2.mygluu.org:
 
 Install stunnel:
 
 ```
-# yum clean all
-# yum install -y epel-release
-# yum repolist
-# yum install -y stunnel
-# wget https://raw.githubusercontent.com/liuliang/centos-stunnel-systemd/master/stunnel.service -O /lib/systemd/system/stunnel.service
+yum clean all
 ```
 
-Please download `/etc/stunnel/redis-server.pem` from **Redis Server** and upload to each **Oxd Server**.
+```
+yum install -y epel-release
+```
+
+```
+yum repolist
+```
+
+```
+yum install -y stunnel
+```
+
+```
+wget https://raw.githubusercontent.com/liuliang/centos-stunnel-systemd/master/stunnel.service -O /lib/systemd/system/stunnel.service
+```
+
+Download `/etc/stunnel/redis-server.pem` from the **Redis Server** and upload to each **oxd server**.
 Write the following content to `/etc/stunnel/stunnel.conf`:
 
 ```
@@ -100,18 +131,24 @@ connect = redis.mygluu.org:16379
 Enable and start stunnel:
 
 ```
-# systemctl enable stunnel.service
-# systemctl start stunnel.service
+systemctl enable stunnel.service
 ```
 
-Install java and oxd-server:
-
 ```
-# yum -y install java-1.8.0-openjdk-headless
-# yum install -y https://repo.gluu.org/centos/7/oxd-server-4.0-centos7.noarch.rpm
+systemctl start stunnel.service
 ```
 
-Set the followings on `/opt/oxd-server/conf/oxd-server.yml`
+Install Java and oxd server:
+
+```
+yum -y install java-1.8.0-openjdk-headless
+```
+
+```
+yum install -y https://repo.gluu.org/centos/7/oxd-server-4.0-centos7.noarch.rpm
+```
+
+Set the following options in `/opt/oxd-server/conf/oxd-server.yml`
 
 ```
 trust_all_certs: true
@@ -126,7 +163,7 @@ op_host: 'https://op.mygluu.org'
 
 ```
 
-Start oxd-server:
+Start the oxd server:
 
 ```
 systemctl start oxd-server
@@ -137,16 +174,25 @@ systemctl start oxd-server
 Install nginx
 
 ```
-# yum clean all
-# yum install -y epel-release
-# yum repolist
-# yum install -y nginx
+yum clean all
 ```
 
-Create self signed certificate:
+```
+yum install -y epel-release
+```
 
 ```
-# openssl req -x509 -newkey rsa:4096 -nodes -out /etc/nginx/httpd.crt -keyout httpd.key -days 365
+yum repolist
+```
+
+```
+yum install -y nginx
+```
+
+Create a self-signed certificate:
+
+```
+openssl req -x509 -newkey rsa:4096 -nodes -out /etc/nginx/httpd.crt -keyout httpd.key -days 365
 ```
 
 Modify `/etc/nginx/nginx.conf` as follows: 
@@ -182,6 +228,9 @@ http {
 Enable and start nginx:
 
 ```
-# systemctl enable nginx.service
-# systemctl start nginx.service
+systemctl enable nginx.service
+```
+
+```
+systemctl start nginx.service
 ```
