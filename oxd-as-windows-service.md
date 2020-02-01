@@ -55,7 +55,7 @@ If installed as `windows service` then the oxd server will start automatically a
 2. We can also uninstall OXD using `unins000.exe` file inside oxd installation directory (eg: `D:\softwares\oxd-server\unins000.exe`).
 
 
-### Issues found in EXE generation in Linux
+### Issues found when EXE generation done on Linux OS
 
 In Linux OS [Inno Setup](http://www.jrsoftware.org/isdl.php) can not installed directly as it is a Windows executable file. For oxd EXE generation on Linux OS, first, we need to extract `Inno Setup` EXE using [Innoextract](http://constexpr.org/innoextract/) then we need to run
 `ISCC.exe` (inside the extracted  `Inno Setup`) using [Wine](https://www.winehq.org/). We are getting below error when we are running `ISCC.exe` with wine. Here we also need to provide the path of innosetup configuration file for oxd EXE generation (generate-oxd-exe.iss) in wine command. On windows, command is working properly.
