@@ -1,32 +1,22 @@
-This tutorial cover the steps involved to generate EXE file for installation of oxd-server as service on windows operating system. Here, we will see the procedure to install and uninstall oxd-server on windows OS using the EXE file.
+This tutorial covers the steps involved to generate the EXE file for the installation of oxd-server as service on Windows operating system. Here, we will see the procedure to install and uninstall oxd-server on windows OS using the EXE file.
 
-## How to generate OXD windows executable installation file (`oxd-server.exe`)
+## How to generate oxd windows executable installation file (`oxd-server.exe`)
 
-There are 2 ways of generating `oxd-server.exe`. The first one is to generate directly from maven build of [oxd project](https://github.com/GluuFederation/oxd). Another way of generating EXE is by using batch file. The important point we should note here is that EXE file can be only generated in windows OS. We are yet not successful to generate exe in OS other than windows (eg: linux). In this tutorial, we will also discuss the challenges we are facing to generate EXE on linux. So let's see the EXE generation using maven first.
-
-### EXE generation using maven
+The important point we should note here is that the EXE file can be only generated in windows OS. We are yet not successful to generate EXE in OS other than windows (eg: Linux). In this tutorial, we will also discuss the challenges we are facing to generate EXE on Linux. So let's see the oxd windows executable installation generation first.
 
 #### Prerequisites
 
 1. Windows OS
 
-   We can generate EXE only on Windows OS. Other OS like linux, Mac etc can not be used for EXE generation.
+   We can generate EXE only on Windows OS.
 
-1. Java 8+
+1. JRE 8+
 
-   Install [Java Standard Edition](http://www.oracle.com/technetwork/java/javase/downloads/2133151) version 8 or higher. Set `JRE_HOME` environment variable on windows.
-
-1. Maven 3+
-
-   Download [maven](https://maven.apache.org/download.cgi) and follow the simple installation instructions. Ensure the `bin` directory is added to your PATH.
-
-1. Git
-
-   Download and install [git](https://git-scm.com/).
+   Install [JRE](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) version 8 or higher. Set `JRE_HOME` environment variable on windows.
 
 1. Inno Setup
 
-   Download and install [Inno Setup](http://www.jrsoftware.org/isdl.php) on Windows OS. Set `INNOSETUP_HOME` environment variable pointing to home folder of Inno Setup installation (eg: `C:\Program Files (x86)\Inno Setup 5`).
+   Download and install [Inno Setup](http://www.jrsoftware.org/isdl.php) on Windows OS. Set `INNOSETUP_HOME` environment variable pointing to the home folder of Inno Setup installation (eg: `C:\Program Files (x86)\Inno Setup 5`).
 
 #### Steps
 
@@ -35,45 +25,14 @@ There are 2 ways of generating `oxd-server.exe`. The first one is to generate di
    If you have `git` installed, just open a console and run below command to clone the project.
    ```
    git clone https://github.com/GluuFederation/oxd.git
-   git checkout version_4.0
-   ```
-
-1. Open file ${OXD_HOME}/oxd-server/pom.xml and to generate exe using maven build set `skip.exe.generation` property to `false` and set path of `ISCC.exe` inside home folder of Inno Setup installation (eg: `C:\Program Files (x86)\Inno Setup 5\ISCC.exe`) in `inno.setup.path` property.
-
-   ```
-   <skip.exe.generation>false</skip.exe.generation>
-   <inno.setup.path>C:/Program Files (x86)/Inno Setup 5/ISCC.exe</inno.setup.path>
-   ```
-
+   ``` 
 1. Issue the below command to build oxd project
    ```
    mvn clean install -Dmaven.test.skip=true
    ```
    Depending on connection speed and computer performance, it may take a couple of minutes to download all required dependencies and build the project.
 
-1. Once the project build is completed `oxd-server.exe` will be generated in `${OXD_HOME}/oxd-server/target` folder.
-
-### EXE generation using batch file
-
-If you are not interested in generating EXE using maven build of source code then you can also generate from batch file (`oxd-create-win-service-exe.bat`) in oxd distribution : `https://ox.gluu.org/maven/org/gluu/oxd-server/4.0.b1/oxd-server-4.0.b1-distribution.zip`. Follow below steps to generate EXE using batch file.
-
-#### Prerequisites
-
-1. Windows OS
-
-   We can generate EXE only on Windows OS. Other OS like linux, Mac etc can not be used for EXE generation.
-
-1. JRE 8+
-
-   Install [JRE](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) version 8 or higher. Set `JRE_HOME` environment variable on windows.
-
-1. Inno Setup
-
-   Download and install [Inno Setup](http://www.jrsoftware.org/isdl.php) on Windows OS. Set `INNOSETUP_HOME` environment variable pointing to home folder of Inno Setup installation (eg: `C:\Program Files (x86)\Inno Setup 5`).
-
-#### Steps
-
-1. Extract `oxd-server-4.0.b1-distribution.zip` downloaded from `https://ox.gluu.org/maven/org/gluu/oxd-server/4.0.b1/oxd-server-4.0.b1-distribution.zip` in a directory and then change directory to the `bin` folder of extracted zip.
+1. Extract `oxd-server-distribution.zip` generated in `${OXD_HOME}/oxd-server/target` folder. Change directory to the `bin` folder inside the extracted zip file.
 
 1. Double click on `oxd-create-win-service-exe.bat` file and this will generate `oxd-server.exe` outside `bin` folder. 
 
@@ -93,13 +52,13 @@ If installed as `windows service` then the oxd server will start automatically a
 
 1. The installed OXD can be uninstalled from `Control Pannel--> Programs-->Uninstall a program`.
 
-2. We can also uninstall OXD using `unins000.exe` file inside oxd installation directory (eg: `C:\Program Files (x86)\oxd-server\unins000.exe`).
+2. We can also uninstall OXD using `unins000.exe` file inside oxd installation directory (eg: `D:\softwares\oxd-server\unins000.exe`).
 
 
-### OXD windows executable installation file generation in linux
+### Issues found in EXE generation in Linux
 
-In linux OS [Inno Setup](http://www.jrsoftware.org/isdl.php) can not installed directly as it is a windows executable file. For oxd EXE generation on linux OS, first we need to extract `Inno Setup` EXE using [Innoextract](http://constexpr.org/innoextract/) then we need to run
-`ISCC.exe` (inside the extracted  `Inno Setup`) using [Wine](https://www.winehq.org/). We are getting below error when we are running `ISCC.exe` with wine.Here we also need to provide path of innosetup configuration file for oxd EXE generation (generate-oxd-exe.iss) in wine command. On windows command is working properly.
+In Linux OS [Inno Setup](http://www.jrsoftware.org/isdl.php) can not installed directly as it is a Windows executable file. For oxd EXE generation on Linux OS, first, we need to extract `Inno Setup` EXE using [Innoextract](http://constexpr.org/innoextract/) then we need to run
+`ISCC.exe` (inside the extracted  `Inno Setup`) using [Wine](https://www.winehq.org/). We are getting below error when we are running `ISCC.exe` with wine. Here we also need to provide the path of innosetup configuration file for oxd EXE generation (generate-oxd-exe.iss) in wine command. On windows, command is working properly.
 
 -- Command Executed
 ```
