@@ -28,7 +28,7 @@ The important point we should note here is that the EXE file can be only generat
    ``` 
 1. Issue the below command to build oxd project
    ```
-   mvn clean install -Dmaven.test.skip=true
+    mvn clean install -Dmaven.test.skip=true -P windows-build
    ```
    Depending on connection speed and computer performance, it may take a couple of minutes to download all required dependencies and build the project.
 
