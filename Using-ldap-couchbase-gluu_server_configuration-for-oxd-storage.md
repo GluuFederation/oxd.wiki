@@ -55,7 +55,7 @@
 ```
 storage: ldap
 storage_configuration:
-  configFileLocation: 'D:/oxd-repo/conf'
+  configFileLocation: '/opt/oxd-server/conf'
 ```
 
 3. Add following ldif in `${OPENDJ_HOME}/config/schema` 
