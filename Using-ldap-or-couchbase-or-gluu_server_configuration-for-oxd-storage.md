@@ -54,9 +54,9 @@
 ```
 storage: ldap
 storage_configuration:
-  type: /etc/gluu/conf/gluu.properties
-  connection: /etc/gluu/conf/gluu-ldap.properties
-  salt: /etc/gluu/conf/salt
+  type: /oxd/conf/gluu.properties
+  connection: /oxd/conf/gluu-ldap.properties
+  salt: /oxd/conf/salt
 
 ```
 
@@ -136,9 +136,9 @@ similar to ldap
 ```
 storage: couchbase
 storage_configuration:
-  type: /etc/gluu/conf/gluu.properties
-  connection: /etc/gluu/conf/gluu-couchbase.properties
-  salt: /etc/gluu/conf/salt
+  type: /oxd/conf/gluu.properties
+  connection: /oxd/conf/gluu-couchbase.properties
+  salt: /oxd/conf/salt
 
 ```
 
