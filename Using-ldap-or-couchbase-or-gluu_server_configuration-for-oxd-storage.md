@@ -63,7 +63,7 @@ storage_configuration:
 ```
 
 3. Add following ldif in baseDN of opendj
-https://github.com/GluuFederation/oxd/blob/issue%23477/oxd-server/src/main/resources/ldap/base-entries.ldif
+https://github.com/GluuFederation/oxd/blob/master/oxd-server/src/main/resources/ldap/05-oxd.ldif
 
 4. oxd can now use `ldap` persistance.
 
