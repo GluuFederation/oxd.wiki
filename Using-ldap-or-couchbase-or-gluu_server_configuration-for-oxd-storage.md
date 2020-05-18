@@ -1,4 +1,4 @@
-## using ldap for oxd storage
+## using (standalone) ldap for oxd storage
 
 1. Create `gluu.properties`, `gluu-ldap.properties` and `salt` files (same as gluu server persistance configuration files)
  **sample `gluu.properties`**
@@ -68,7 +68,7 @@ https://github.com/GluuFederation/oxd/blob/issue%23477/oxd-server/src/main/resou
 
 5. oxd can now use `ldap` persistance.
 
-## using `couchbase` for oxd storage
+## using (standalone) `couchbase` for oxd storage
 
 1. Install couchbase from https://www.couchbase.com/downloads
 
@@ -144,7 +144,7 @@ storage_configuration:
 
 5. oxd is ready to use couchbase.
 
-## using `gluu_server_configuration` for oxd storage
+## using `gluu_server_configuration` (i.e. ldap and couchbase from Gluu server) for oxd storage
 
 1. Just set storage to `gluu_server_configuration` and provide path of gluu persistence config files in `oxd-server.yml`. oxd will read persistance.type from config files.
 
