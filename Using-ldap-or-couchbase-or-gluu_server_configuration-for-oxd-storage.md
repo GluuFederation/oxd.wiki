@@ -1,7 +1,8 @@
 ## using (standalone) ldap for oxd storage
 
 1. Create `gluu.properties`, `gluu-ldap.properties` and `salt` files (same as gluu server persistance configuration files)
- **sample `gluu.properties`**
+ 
+**sample `gluu.properties`**
 
  ```
  persistence.type=ldap
