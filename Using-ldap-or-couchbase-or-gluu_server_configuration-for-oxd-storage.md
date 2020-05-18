@@ -61,13 +61,10 @@ storage_configuration:
 
 ```
 
-3. Add following ldif in `${OPENDJ_HOME}/config/schema` 
-https://github.com/GluuFederation/oxd/blob/issue%23477/oxd-server/src/main/resources/ldap/05-oxd.ldif
-
-4. Add following ldif in baseDN of opendj
+3. Add following ldif in baseDN of opendj
 https://github.com/GluuFederation/oxd/blob/issue%23477/oxd-server/src/main/resources/ldap/base-entries.ldif
 
-5. oxd can now use `ldap` persistance.
+4. oxd can now use `ldap` persistance.
 
 ## using (standalone) `couchbase` for oxd storage
 
