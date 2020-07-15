@@ -20,6 +20,8 @@ Separating a monolithic system to an ecosystem of microservices is like running 
 
 Take the example of a monolithic application with all of the components built into a single code base. One team comes and decides to extract one of these services outside of the application. So the 'Accounts' service is extracted and it lives separately from all the other components. The 'Accounts' microservice will need complementary features like authentication, authorization, access management, logging etc. to work. Now when another service say 'Human Resource' is extracted from the application then the same or other complementary features may/will be again required. This will lead to code duplication to make complementary features available for each extracted microservices which is not good.
 
+![](https://raw.githubusercontent.com/duttarnab/react-spring-login/master/src/main/resources/monolithic.png)
+
 # Gluu Gateway
 
 Gluu Gateway (GG) bundles the open-source Kong Gateway for its core functionality and adds a GUI and custom plugins to enable access management policy enforcement using OAuth, UMA, OpenID Connect and Open Policy Agent (OPA). In addition, GG supports the broader ecosystem of Kong plugins to enable API rate limiting, logging, and many other capabilities.
