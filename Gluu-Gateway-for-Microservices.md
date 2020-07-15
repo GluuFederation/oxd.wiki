@@ -30,6 +30,8 @@ Gluu Gateway (GG) bundles the open-source Kong Gateway for its core functionalit
 
 For the above use case, GG can help in 2 ways. It forms an abstraction layer that sits on the execution path of every request that is going to one of these microservices and centralized together all of those common features that otherwise each microservices will have to implement. In GG we call those features as plugins. Plugins are the middleware functionality that you can dynamically apply on top of any microservice behind the GG cluster.
 
+![](https://raw.githubusercontent.com/duttarnab/react-spring-login/master/src/main/resources/GG.png)
+
 Another use case of GG is aggregating and collapsing different responses into one response. When you have microservices using other microservices some time we need to make a request to more than one upstream services. So the gateway will form an abstraction layer in front of the microservices architecture in order to collapse these responses into one response. So the client will make one request and the gateway will trigger other requests in your infrastructure and return a response. This is especially useful if you want to optimize for bandwidth and size because you do not have to trigger multiple requests and keep track of the state of the request.
 
 
