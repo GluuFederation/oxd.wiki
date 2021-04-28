@@ -2,7 +2,7 @@
 
 To signed/encyrpted `request object` on the client-side we need to generate client-jwks. In oxd we are using `org.gluu.oxauth.model.crypto.OxAuthCryptoProvider` (from oxauth) to generate jwks.
 
-1. Create an instance of `OxAuthCryptoProvider` using Keystore-Path, Keystore-password, and CryptProvider-name as parameters.
+1. Create an instance of `OxAuthCryptoProvider` providing Keystore-Path, Keystore-password, and CryptProvider-dn-name (any appropriate dn) as parameters.
 
 ```
 this.cryptoProvider = new OxAuthCryptoProvider(configuration.getCryptProviderKeyStorePath(), configuration.getCryptProviderKeyStorePassword(), configuration.getCryptProviderDnName());
@@ -17,7 +17,7 @@ Please follow https://github.com/GluuFederation/oxd/blob/master/oxd-server/src/m
 
 ## OIDC Client
 
-In registered OIDC client (on oxtrust) add the following fields in `Encryption/signing settings` tab:
+In registered OIDC client (on oxtrust) add the following fields in `Encryption/signing settings` tab and save:
 
 1. `JWS alg Algorithm for signing Request Objects` - To define the algorithm to sign the request object.
 2. `JWKS` - Define `client-jwks` in this field. 
@@ -32,8 +32,8 @@ Check: https://github.com/GluuFederation/oxd/blob/master/oxd-server/src/main/jav
 
 Check: https://github.com/GluuFederation/oxd/blob/master/oxd-server/src/main/java/org/gluu/oxd/server/op/GetRequestObjectUriOperation.java#L54
 
-3. The authorization url with the signed request object can be created by add the request-object to `request` param.
+3. The authorization URL with the signed request object can be created by adding the request-object to the request param.
 
 ex: https://openid.net/specs/openid-connect-core-1_0.html#RequestParameter
 
-Reference : https://openid.net/specs/openid-connect-core-1_0.html#RequestObject
+Reference: https://openid.net/specs/openid-connect-core-1_0.html#RequestObject
