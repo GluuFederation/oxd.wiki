@@ -19,7 +19,7 @@ Please follow https://github.com/GluuFederation/oxd/blob/master/oxd-server/src/m
 
 In registered OIDC client (on oxtrust) add the following fields in `Encryption/signing settings` tab and save:
 
-1. `JWS alg Algorithm for signing Request Objects` - To define the algorithm to sign the request object.
+1. `JWS alg Algorithm for signing Request Objects` - define the algorithm to sign the request object.
 2. `JWKS` - Define `client-jwks` in this field. 
 
 ## Sign parameters of the authorization request
